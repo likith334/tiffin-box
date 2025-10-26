@@ -1,0 +1,83 @@
+.testimonial-section {
+  background-color: #000;
+  color: #fff;
+  padding: 80px 40px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.testimonial-section h2 {
+  font-size: 2.5rem;
+  color: #FFD700;
+  margin-bottom: 10px;
+  border: 2px solid #800080; /* purple border */
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.testimonial-section h4 {
+  font-size: 1.4rem;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.testimonial-card {
+  background-color: #111;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.profile-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 2px solid #FFD700;
+}
+
+.reviewer-info h5 {
+  font-size: 1rem;
+  color: #FFD700;
+  margin: 0;
+}
+
+.reviewer-info span {
+  font-size: 0.9rem;
+  color: #aaa;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.stars {
+  color: #FFD700;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.review-text {
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.6;
+}
+@media (max-width: 768px) {
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+}

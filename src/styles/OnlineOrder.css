@@ -1,0 +1,73 @@
+.order-section {
+  display: flex;
+  background-color: #000;
+  color: #fff;
+  height: 100vh;
+  padding: 60px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.order-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-right: 40px;
+}
+
+.order-left h2 {
+  font-size: 2.2rem;
+  color: #FFD700;
+  margin-bottom: 10px;
+}
+
+.order-left h4 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.order-left p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+.order-online-btn {
+  background-color: #FFD700;
+  color: #000;
+  border: none;
+  padding: 14px 28px;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.order-online-btn:hover {
+  background-color: #e6c200;
+}
+
+.order-right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dish-small {
+  position: absolute;
+  top: 60px;
+  right: 100px;
+  width: 120px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.scooter-art {
+  width: 400px;
+  opacity: 0.8;
+}
